@@ -1,6 +1,6 @@
 # CrossBorder Living Flutter Design System
 
-A Flutter component library for bilingual English and Spanish interfaces. It combines color and type tokens, light and dark themes, accessible interaction helpers, formatting utilities, and reusable components. The package keeps its product identity while exposing the visual and interaction pieces independently of the original application.
+A Flutter component library for bilingual English and Spanish interfaces. It combines color and type tokens, light and dark themes, accessible interaction helpers, formatting utilities, and reusable components for CrossBorder Living screens.
 
 ## Foundations
 
