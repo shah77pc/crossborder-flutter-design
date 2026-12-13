@@ -19,7 +19,7 @@ const _copyChat = CbCopy('Live chat', 'Chat en vivo');
 ///
 /// WhatsApp is the main action, on the `whatsapp` role color with a chat glyph (never the
 /// WhatsApp logo); call and chat are secondary. The call button shows [phoneDisplay] when given
-/// ("+1 818 791 8189") so guests can read the number. The group stacks vertically on its own when
+/// ("+1 202 555 0142") so guests can read the number. The group stacks vertically on its own when
 /// the labels no longer fit side by side, as Spanish labels often do. [compact] shows icon buttons
 /// only, for tight toolbars; their labels are still spoken and shown as tooltips. Pass only the
 /// callbacks for the channels you offer.
@@ -44,7 +44,7 @@ class CbContactActions extends StatelessWidget {
   /// Opens the live chat panel.
   final VoidCallback? onChat;
 
-  /// The phone number as people read it: "+1 818 791 8189".
+  /// The phone number as people read it: "+1 202 555 0142".
   final String? phoneDisplay;
 
   /// Lays the buttons out in a row (stacking when they do not fit) or a column.

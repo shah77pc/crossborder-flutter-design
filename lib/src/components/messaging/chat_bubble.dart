@@ -157,7 +157,7 @@ class CbChatBubble extends StatelessWidget {
   /// Text matching this pattern in business messages becomes a link. Null: no links.
   final RegExp? linkPattern;
 
-  /// The visible label for a matched link, e.g. "WhatsApp +1 818 791 8189"; defaults to the match.
+  /// The visible label for a matched link, e.g. "WhatsApp +1 202 555 0142"; defaults to the match.
   final String Function(String match)? linkLabel;
 
   /// Opens a matched link.

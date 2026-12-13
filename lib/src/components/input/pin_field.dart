@@ -46,8 +46,8 @@ class CbPinField extends StatefulWidget {
   /// Label above the boxes: "Code" / "Código".
   final String? label;
 
-  /// Helper under the boxes: "We sent it on WhatsApp to +1 818 791 8189." /
-  /// "Te lo enviamos por WhatsApp al +1 818 791 8189."
+  /// Helper under the boxes: "We sent it on WhatsApp to +1 202 555 0142." /
+  /// "Te lo enviamos por WhatsApp al +1 202 555 0142."
   final String? helper;
 
   /// Error message; draws every box in `negative`: "That code didn't work. Try again." /

@@ -148,7 +148,7 @@ class CbFooterLink {
   /// Creates a footer link.
   const CbFooterLink({required this.label, required this.onPressed, this.external = false});
 
-  /// "Privacy" / "Privacidad", "WhatsApp +1 818 791 8189".
+  /// "Privacy" / "Privacidad", "WhatsApp +1 202 555 0142".
   final String label;
 
   /// Opens the page or app.

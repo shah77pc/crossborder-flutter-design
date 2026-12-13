@@ -100,7 +100,7 @@ class CbPhoneField extends StatefulWidget {
   /// Label above the row: "WhatsApp number" / "Número de WhatsApp".
   final String? label;
 
-  /// Example shown while empty: "818 791 8189".
+  /// Example shown while empty: "202 555 0142".
   final String? placeholder;
 
   /// Helper under the number: "We'll send a 6-digit code." / "Te enviaremos un código de 6 dígitos."
