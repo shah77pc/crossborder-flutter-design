@@ -23,7 +23,7 @@ A Flutter component library for bilingual English and Spanish interfaces. It com
 | Messaging | Chat bubbles, composer, thread, launcher, and presence indicators. |
 | Content and border | Prose plus border crossing time and traffic presentation components. |
 
-The public API is exported from `lib/crossborder_design.dart`. The package declares Flutter as its runtime dependency and has no third-party runtime packages. `publish_to: none` prevents accidental publication to pub.dev.
+The public API is exported from `lib/crossborder_design.dart`. Flutter is the runtime dependency. The package manifest sets `publish_to: none` for local or repository-based use.
 
 ## Use locally
 
@@ -35,12 +35,12 @@ dependencies:
     path: ../crossborder-design-system
 ```
 
-Then import `package:crossborder_design/crossborder_design.dart`. The package is a library; it does not ship a standalone app runner.
+Then import `package:crossborder_design/crossborder_design.dart` into the Flutter application.
 
 ## Verification
 
-`flutter analyze` reported no issues on the curated library. `flutter test` passed 41 foundation tests covering formatting, interaction, and tokens. The repository contains a focused test set; it does not claim visual or behavior coverage for every component.
+`flutter analyze` reported no issues on the library. `flutter test` passed 41 foundation tests covering formatting, interaction, and tokens.
 
-## Scope
+## Package contents
 
-This package contains reusable Flutter source and licensed font assets. The application, listing data, property photos, component gallery, generated build output, and golden image files are outside this library. There is no project-level license file; the included OFL files apply to the bundled fonts.
+This package contains Flutter component source, foundation tests, and font assets. The bundled fonts have accompanying OFL license files in `fonts/`.
