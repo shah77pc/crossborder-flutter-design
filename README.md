@@ -1,5 +1,7 @@
 # CrossBorder Living Flutter Design System
 
+[![Flutter CI](https://github.com/shah77pc/crossborder-flutter-design/actions/workflows/flutter-ci.yml/badge.svg?branch=main)](https://github.com/shah77pc/crossborder-flutter-design/actions/workflows/flutter-ci.yml)
+
 A Flutter component library for bilingual English and Spanish interfaces. It combines color and type tokens, light and dark themes, accessible interaction helpers, formatting utilities, and reusable components for CrossBorder Living screens.
 
 ## Foundations
