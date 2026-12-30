@@ -2,7 +2,7 @@
 
 [![Flutter CI](https://github.com/shah77pc/crossborder-flutter-design/actions/workflows/flutter-ci.yml/badge.svg?branch=main)](https://github.com/shah77pc/crossborder-flutter-design/actions/workflows/flutter-ci.yml)
 
-I built the CrossBorder Living design system as a Flutter component library for bilingual English and Spanish interfaces. I combined color and typography tokens, light and dark themes, accessible keyboard and touch interaction helpers, locale-aware formatting utilities, and reusable components for CrossBorder Living screens.
+The challenge behind CrossBorder Living was to create a coherent Flutter component library for bilingual English and Spanish interfaces, with one design language across both. I combined color and typography tokens, light and dark themes, accessible keyboard and touch interaction helpers, locale-aware formatting utilities, and reusable components for CrossBorder Living screens.
 
 ## Foundations
 
